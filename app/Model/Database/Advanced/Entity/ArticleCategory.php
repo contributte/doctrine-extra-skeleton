@@ -3,6 +3,7 @@
 namespace App\Model\Database\Advanced\Entity;
 
 use App\Model\Database\Advanced\Repository\ArticleCategoryRepository;
+use App\Model\Database\Entity\Entity;
 use Doctrine\Common\Collections\ArrayCollection;
 use Doctrine\Common\Collections\Collection;
 use Doctrine\ORM\Mapping as ORM;
@@ -11,7 +12,7 @@ use Gedmo\Mapping\Annotation as Gedmo;
 #[Gedmo\Tree(type: 'nested')]
 #[ORM\Table]
 #[ORM\Entity(repositoryClass: ArticleCategoryRepository::class)]
-class ArticleCategory
+class ArticleCategory extends Entity
 {
 
 	#[ORM\Column(name: 'id', type: 'integer')]
