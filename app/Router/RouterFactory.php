@@ -13,7 +13,7 @@ final class RouterFactory
 	public static function createRouter(): RouteList
 	{
 		$router = new RouteList();
-		$router->addRoute('<presenter>[[/<locale=en_GB>][/<action>]]', [
+		$router->addRoute('<presenter>[/<locale en_GB|cs_CZ>][/<action>]', [
 			'presenter' => 'Basic',
 			'action' => 'default',
 			'locale' => 'en_GB',
